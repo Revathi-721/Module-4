@@ -15,7 +15,7 @@ To write a Python program that handles an **IndexError** when trying to access a
 list1 = [10, 20, 30, 40]
 
 try:
-    print(list1[5])  # Accessing an out-of-range index
+    print(list1[5])  
 except IndexError:
     print("You're out of list range")
 ~~~
